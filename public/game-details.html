@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Details | Bolt Gaming</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="vite.svg" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="javascript.svg" alt="Bolt Logo">
+                <h1>Bolt Gaming</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="btn">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="game-details">
+        <div class="container">
+            <div class="game-header">
+                <h2 id="game-title">Cyber Odyssey</h2>
+                <div class="game-meta">
+                    <span class="game-genre">Action, Adventure</span>
+                    <span class="game-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-value">4.2</span>
+                        <span class="rating-count">(128 reviews)</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="game-content">
+                <div class="game-media">
+                    <div class="game-main-image">
+                        <img src="/placeholder.svg?height=400&width=600" alt="Cyber Odyssey" id="game-main-img">
+                    </div>
+                    <div class="game-thumbnails">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Screenshot 1" class="thumbnail active">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Screenshot 2" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Screenshot 3" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Screenshot 4" class="thumbnail">
+                    </div>
+                </div>
+
+                <div class="game-info-container">
+                    <div class="game-description">
+                        <h3>About the Game</h3>
+                        <p>Cyber Odyssey is an action-packed adventure set in a dystopian future where technology has taken over society. As a skilled hacker named Alex, you must navigate through a complex web of corporate espionage, rogue AI, and digital warfare to uncover the truth behind a global conspiracy.</p>
+                        <p>The game features a rich, immersive world with stunning visuals, a compelling storyline, and a unique blend of stealth, combat, and puzzle-solving gameplay mechanics.</p>
+                    </div>
+
+                    <div class="game-details-grid">
+                        <div class="game-detail-item">
+                            <h4>Developer</h4>
+                            <p>NeoTech Studios</p>
+                        </div>
+                        <div class="game-detail-item">
+                            <h4>Publisher</h4>
+                            <p>Digital Frontier Games</p>
+                        </div>
+                        <div class="game-detail-item">
+                            <h4>Release Date</h4>
+                            <p>October 15, 2024</p>
+                        </div>
+                        <div class="game-detail-item">
+                            <h4>Platforms</h4>
+                            <p>PC, PlayStation 5, Xbox Series X/S</p>
+                        </div>
+                        <div class="game-detail-item">
+                            <h4>ESRB Rating</h4>
+                            <p>M (Mature)</p>
+                        </div>
+                        <div class="game-detail-item">
+                            <h4>Multiplayer</h4>
+                            <p>Yes (Online, 2-16 players)</p>
+                        </div>
+                    </div>
+
+                    <div class="game-actions">
+                        <button class="btn btn-primary">Add to Wishlist</button>
+                        <button class="btn">Write a Review</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-tabs">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="system-requirements">System Requirements</button>
+                    <button class="tab-btn" data-tab="reviews">Reviews</button>
+                    <button class="tab-btn" data-tab="related-games">Related Games</button>
+                </div>
+                
+                <div class="tab-content active" id="system-requirements">
+                    <div class="requirements-container">
+                        <div class="requirements-column">
+                            <h3>Minimum Requirements</h3>
+                            <ul>
+                                <li><strong>OS:</strong> Windows 10 64-bit</li>
+                                <li><strong>Processor:</strong> Intel Core i5-6600K / AMD Ryzen 5 1600</li>
+                                <li><strong>Memory:</strong> 8 GB RAM</li>
+                                <li><strong>Graphics:</strong> NVIDIA GTX 1060 6GB / AMD RX 580 8GB</li>
+                                <li><strong>DirectX:</strong> Version 12</li>
+                                <li><strong>Storage:</strong> 60 GB available space</li>
+                                <li><strong>Network:</strong> Broadband Internet connection</li>
+                            </ul>
+                        </div>
+                        <div class="requirements-column">
+                            <h3>Recommended Requirements</h3>
+                            <ul>
+                                <li><strong>OS:</strong> Windows 10/11 64-bit</li>
+                                <li><strong>Processor:</strong> Intel Core i7-8700K / AMD Ryzen 7 3700X</li>
+                                <li><strong>Memory:</strong> 16 GB RAM</li>
+                                <li><strong>Graphics:</strong> NVIDIA RTX 3060 / AMD RX 6700 XT</li>
+                                <li><strong>DirectX:</strong> Version 12</li>
+                                <li><strong>Storage:</strong> 60 GB SSD</li>
+                                <li><strong>Network:</strong> Broadband Internet connection</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="reviews">
+                    <div class="reviews-container">
+                        <div class="review-summary">
+                            <div class="review-average">
+                                <h3>4.2</h3>
+                                <div class="stars">★★★★☆</div>
+                                <p>Based on 128 reviews</p>
+                            </div>
+                            <div class="review-breakdown">
+                                <div class="review-bar">
+                                    <span>5 ★</span>
+                                    <div class="progress-bar"><div class="progress" style="width: 60%"></div></div>
+                                    <span>60%</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span>4 ★</span>
+                                    <div class="progress-bar"><div class="progress" style="width: 25%"></div></div>
+                                    <span>25%</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span>3 ★</span>
+                                    <div class="progress-bar"><div class="progress" style="width: 10%"></div></div>
+                                    <span>10%</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span>2 ★</span>
+                                    <div class="progress-bar"><div class="progress" style="width: 3%"></div></div>
+                                    <span>3%</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span>1 ★</span>
+                                    <div class="progress-bar"><div class="progress" style="width: 2%"></div></div>
+                                    <span>2%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="user-reviews">
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <div class="reviewer-info">
+                                        <img src="/placeholder.svg?height=50&width=50" alt="User Avatar" class="reviewer-avatar">
+                                        <div>
+                                            <h4>GamerPro123</h4>
+                                            <span class="review-date">Posted on May 2, 2025</span>
+                                        </div>
+                                    </div>
+                                    <div class="review-rating">
+                                        <span class="stars">★★★★★</span>
+                                        <span>5.0</span>
+                                    </div>
+                                </div>
+                                <div class="review-body">
+                                    <p>Absolutely amazing game! The storyline is captivating, and the graphics are stunning. The gameplay mechanics are intuitive yet challenging. I've spent over 40 hours playing and still haven't uncovered all the secrets. Highly recommended for any cyberpunk or action-adventure fan!</p>
+                                </div>
+                            </div>
+
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <div class="reviewer-info">
+                                        <img src="/placeholder.svg?height=50&width=50" alt="User Avatar" class="reviewer-avatar">
+                                        <div>
+                                            <h4>CasualGamer42</h4>
+                                            <span class="review-date">Posted on April 28, 2025</span>
+                                        </div>
+                                    </div>
+                                    <div class="review-rating">
+                                        <span class="stars">★★★★☆</span>
+                                        <span>4.0</span>
+                                    </div>
+                                </div>
+                                <div class="review-body">
+                                    <p>Great game overall, but there are some performance issues on older hardware. The story is engaging, and the character development is excellent. Combat can feel a bit repetitive after a while, but the hacking mechanics keep things interesting. Worth picking up, especially if you have a decent gaming rig.</p>
+                                </div>
+                            </div>
+
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <div class="reviewer-info">
+                                        <img src="/placeholder.svg?height=50&width=50" alt="User Avatar" class="reviewer-avatar">
+                                        <div>
+                                            <h4>CyberFanatic</h4>
+                                            <span class="review-date">Posted on April 25, 2025</span>
+                                        </div>
+                                    </div>
+                                    <div class="review-rating">
+                                        <span class="stars">★★★☆☆</span>
+                                        <span>3.0</span>
+                                    </div>
+                                </div>
+                                <div class="review-body">
+                                    <p>Decent game, but doesn't quite live up to the hype. The world is visually impressive, but the side quests feel repetitive and don't add much to the main story. The stealth mechanics are inconsistent, sometimes feeling too easy and other times frustratingly difficult. It's worth playing, but maybe wait for a sale.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="load-more">
+                            <button class="btn">Load More Reviews</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="related-games">
+                    <div class="related-games-grid">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="/placeholder.svg?height=150&width=250" alt="Related Game 1">
+                            </div>
+                            <div class="game-info">
+                                <h3>Neon Shadows</h3>
+                                <p class="game-genre">Action, Cyberpunk</p>
+                                <div class="game-rating">
+                                    <span class="stars">★★★★☆</span>
+                                    <span class="rating-value">4.0</span>
+                                </div>
+                                <a href="game-details.html?id=7" class="btn">View Details</a>
+                            </div>
+                        </div>
+
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="/placeholder.svg?height=150&width=250" alt="Related Game 2">
+                            </div>
+                            <div class="game-info">
+                                <h3>Digital Frontier</h3>
+                                <p class="game-genre">Adventure, Sci-Fi</p>
+                                <div class="game-rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span class="rating-value">4.5</span>
+                                </div>
+                                <a href="game-details.html?id=8" class="btn">View Details</a>
+                            </div>
+                        </div>
+
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="/placeholder.svg?height=150&width=250" alt="Related Game 3">
+                            </div>
+                            <div class="game-info">
+                                <h3>Hacker's Code</h3>
+                                <p class="game-genre">Strategy, Puzzle</p>
+                                <div class="game-rating">
+                                    <span class="stars">★★★★☆</span>
+                                    <span class="rating-value">4.2</span>
+                                </div>
+                                <a href="game-details.html?id=9" class="btn">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="javascript.svg" alt="Bolt Logo">
+                    <h2>Bolt Gaming</h2>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="games.html">Games</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for the latest gaming news and updates.</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bolt Gaming. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Game details page specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get game ID from URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const gameId = urlParams.get('id');
+            
+            console.log('Viewing game with ID:', gameId);
+            // In a real implementation, this would fetch the game details from the server
+            
+            // Tab switching functionality
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons and contents
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = this.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // Image gallery functionality
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.getElementById('game-main-img');
+            
+            thumbnails.forEach(thumbnail => {
+                thumbnail.addEventListener('click', function() {
+                    // Update main image
+                    mainImage.src = this.src.replace('height=100&width=150', 'height=400&width=600');
+                    
+                    // Update active thumbnail
+                    thumbnails.forEach(thumb => thumb.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
